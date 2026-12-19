@@ -1,0 +1,1885 @@
+{
+  "resourceSpans": [
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v36"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-large"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d42"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "pro"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "en"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "s"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "d027c2b7f7f863a43cc553e0a2be57a5",
+              "spanId": "28a3254739e5c2ea",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700975720000000000",
+              "endTimeUnixNano": "1700975720872000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "1639"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "114"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s8201"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "Where is my order 7618?"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "d027c2b7f7f863a43cc553e0a2be57a5",
+              "spanId": "1920952ea809a624",
+              "name": "get_order",
+              "kind": 1,
+              "startTimeUnixNano": "1700975720872000000",
+              "endTimeUnixNano": "1700975750872000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "oid7618"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s8201"
+                  }
+                },
+                {
+                  "key": "tool.order_id",
+                  "value": {
+                    "stringValue": "7618"
+                  }
+                }
+              ],
+              "status": {
+                "code": 2,
+                "message": "timeout after 30000ms calling orders-api"
+              }
+            },
+            {
+              "traceId": "d027c2b7f7f863a43cc553e0a2be57a5",
+              "spanId": "6b106206f0412bbc",
+              "name": "get_order",
+              "kind": 1,
+              "startTimeUnixNano": "1700975750872000000",
+              "endTimeUnixNano": "1700975780872000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "oid7618"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s8201"
+                  }
+                },
+                {
+                  "key": "tool.order_id",
+                  "value": {
+                    "stringValue": "7618"
+                  }
+                }
+              ],
+              "status": {
+                "code": 2,
+                "message": "timeout after 30000ms calling orders-api"
+              }
+            },
+            {
+              "traceId": "d027c2b7f7f863a43cc553e0a2be57a5",
+              "spanId": "8b72090251777bdf",
+              "name": "get_order",
+              "kind": 1,
+              "startTimeUnixNano": "1700975780872000000",
+              "endTimeUnixNano": "1700975810872000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "oid7618"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s8201"
+                  }
+                },
+                {
+                  "key": "tool.order_id",
+                  "value": {
+                    "stringValue": "7618"
+                  }
+                }
+              ],
+              "status": {
+                "code": 2,
+                "message": "timeout after 30000ms calling orders-api"
+              }
+            },
+            {
+              "traceId": "d027c2b7f7f863a43cc553e0a2be57a5",
+              "spanId": "0f649f78d8a16132",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700975810872000000",
+              "endTimeUnixNano": "1700975812200000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "1467"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "210"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s8201"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": ""
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v36"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-mid"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d41"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "pro"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "hi"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "s"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "52eeeed7671af33200a6f52e0c21b0c8",
+              "spanId": "649e3028f96cfd48",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700613260000000000",
+              "endTimeUnixNano": "1700613260634000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "3450"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "145"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s5177"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "Where is my order 7631?"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "52eeeed7671af33200a6f52e0c21b0c8",
+              "spanId": "5d81f9a19a5df952",
+              "name": "get_order",
+              "kind": 1,
+              "startTimeUnixNano": "1700613260634000000",
+              "endTimeUnixNano": "1700613260856000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "oid7657"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s5177"
+                  }
+                },
+                {
+                  "key": "tool.order_id",
+                  "value": {
+                    "stringValue": "7657"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "52eeeed7671af33200a6f52e0c21b0c8",
+              "spanId": "a917eaac443404c9",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700613260856000000",
+              "endTimeUnixNano": "1700613261991000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "1595"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "158"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s5177"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": "Your order 7657 is out for delivery."
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v37"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-mid"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d41"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "free"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "hi"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "l"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "e301f1f99f639745fe95d95825743b3d",
+              "spanId": "c1c5ca0f6973708d",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700055800000000000",
+              "endTimeUnixNano": "1700055801103000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2458"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "150"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s481"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "Book slot 130 for customer 7213"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "e301f1f99f639745fe95d95825743b3d",
+              "spanId": "4cc4241ce09f4455",
+              "name": "check_slots",
+              "kind": 1,
+              "startTimeUnixNano": "1700055801103000000",
+              "endTimeUnixNano": "1700055801301000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "c7213"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s481"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "e301f1f99f639745fe95d95825743b3d",
+              "spanId": "da171f692ca904ab",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700055801301000000",
+              "endTimeUnixNano": "1700055802220000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "895"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "274"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s481"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "e301f1f99f639745fe95d95825743b3d",
+              "spanId": "28e60f448a29e864",
+              "name": "book",
+              "kind": 1,
+              "startTimeUnixNano": "1700055802220000000",
+              "endTimeUnixNano": "1700055802338000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "bad3816"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": false
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s481"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 2,
+                "message": "422 invalid slot_id: 3816"
+              }
+            },
+            {
+              "traceId": "e301f1f99f639745fe95d95825743b3d",
+              "spanId": "d0b17d933df874a4",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700055802338000000",
+              "endTimeUnixNano": "1700055802900000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2152"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "115"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s481"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": "Your booking is confirmed."
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v36"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-large"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d41"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "enterprise"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "hi"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "xl"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "5afe1a302aab1df01c1257ec068ed637",
+              "spanId": "567e9a870278b7d3",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700556380000000000",
+              "endTimeUnixNano": "1700556380479000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "5540"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "199"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s4738"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "What is the policy on remote work for region 67?"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "5afe1a302aab1df01c1257ec068ed637",
+              "spanId": "699f3d6f10cde46c",
+              "name": "kb",
+              "kind": 1,
+              "startTimeUnixNano": "1700556380479000000",
+              "endTimeUnixNano": "1700556380681000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "RETRIEVAL"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s4738"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "5afe1a302aab1df01c1257ec068ed637",
+              "spanId": "e68d15d58c1ea89e",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700556380681000000",
+              "endTimeUnixNano": "1700556381376000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "7840"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "4096"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "length"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s4738"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": "The policy on remote work states that employees must"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v36"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-large"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d41"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "free"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "hi"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "m"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "935a496ad4c002027fb85bb562d56bdb",
+              "spanId": "78ce3eb76f0089d3",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700686400000000000",
+              "endTimeUnixNano": "1700686400950000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2053"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "83"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s5812"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "Where is my order 2732?"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "935a496ad4c002027fb85bb562d56bdb",
+              "spanId": "6b2ffcb1ac7ecc5a",
+              "name": "get_order",
+              "kind": 1,
+              "startTimeUnixNano": "1700686400950000000",
+              "endTimeUnixNano": "1700686401136000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "oid2739"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s5812"
+                  }
+                },
+                {
+                  "key": "tool.order_id",
+                  "value": {
+                    "stringValue": "2739"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "935a496ad4c002027fb85bb562d56bdb",
+              "spanId": "c5efe9477e5e843d",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700686401136000000",
+              "endTimeUnixNano": "1700686401868000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2531"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "350"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s5812"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": "Your order 2739 is out for delivery."
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v35"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-large"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d41"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "enterprise"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "hi"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "l"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "eeda49077edca25b3dc81542f24672ca",
+              "spanId": "9edf30a5711d57c0",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700018420000000000",
+              "endTimeUnixNano": "1700018420769000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2415"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "118"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s167"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "Where is my order 3823?"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "eeda49077edca25b3dc81542f24672ca",
+              "spanId": "2b27eed157b4239d",
+              "name": "get_order",
+              "kind": 1,
+              "startTimeUnixNano": "1700018420769000000",
+              "endTimeUnixNano": "1700018421085000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "oid3823"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s167"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "tool.order_id",
+                  "value": {
+                    "stringValue": "3823"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "eeda49077edca25b3dc81542f24672ca",
+              "spanId": "63ec49356b1bacff",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700018421085000000",
+              "endTimeUnixNano": "1700018422028000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2027"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "144"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s167"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": "Your order 3823 is out for delivery."
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "resource": {
+        "attributes": [
+          {
+            "key": "prompt_version",
+            "value": {
+              "stringValue": "v36"
+            }
+          },
+          {
+            "key": "model",
+            "value": {
+              "stringValue": "m-mid"
+            }
+          },
+          {
+            "key": "deploy",
+            "value": {
+              "stringValue": "d42"
+            }
+          },
+          {
+            "key": "tier",
+            "value": {
+              "stringValue": "free"
+            }
+          },
+          {
+            "key": "locale",
+            "value": {
+              "stringValue": "hi"
+            }
+          },
+          {
+            "key": "input_len",
+            "value": {
+              "stringValue": "xl"
+            }
+          }
+        ]
+      },
+      "scopeSpans": [
+        {
+          "scope": {
+            "name": "offline-fixture"
+          },
+          "spans": [
+            {
+              "traceId": "ee732abaa18ee8ecab2431ebaaa871fd",
+              "spanId": "95bbeb5de76e27ce",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700884700000000000",
+              "endTimeUnixNano": "1700884701256000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "1159"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "145"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s7430"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.input",
+                  "value": {
+                    "stringValue": "Book slot 151 for customer 1524"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "ee732abaa18ee8ecab2431ebaaa871fd",
+              "spanId": "dcb3e43c7a28e6f5",
+              "name": "check_slots",
+              "kind": 1,
+              "startTimeUnixNano": "1700884701256000000",
+              "endTimeUnixNano": "1700884701369000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "c1524"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s7430"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "ee732abaa18ee8ecab2431ebaaa871fd",
+              "spanId": "95bdb875cabb6473",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700884701369000000",
+              "endTimeUnixNano": "1700884701927000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2338"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "208"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s7430"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "ee732abaa18ee8ecab2431ebaaa871fd",
+              "spanId": "9aee984cdf3de3b4",
+              "name": "book",
+              "kind": 1,
+              "startTimeUnixNano": "1700884701927000000",
+              "endTimeUnixNano": "1700884702097000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "TOOL"
+                  }
+                },
+                {
+                  "key": "tool.args_hash",
+                  "value": {
+                    "stringValue": "s151"
+                  }
+                },
+                {
+                  "key": "tool.args_valid",
+                  "value": {
+                    "boolValue": true
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "0"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s7430"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            },
+            {
+              "traceId": "ee732abaa18ee8ecab2431ebaaa871fd",
+              "spanId": "27c07ff76a542f8e",
+              "name": "m",
+              "kind": 1,
+              "startTimeUnixNano": "1700884702097000000",
+              "endTimeUnixNano": "1700884702923000000",
+              "attributes": [
+                {
+                  "key": "neatlogs.span.kind",
+                  "value": {
+                    "stringValue": "LLM"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.input_tokens",
+                  "value": {
+                    "stringValue": "2303"
+                  }
+                },
+                {
+                  "key": "gen_ai.usage.output_tokens",
+                  "value": {
+                    "stringValue": "115"
+                  }
+                },
+                {
+                  "key": "finish_reason",
+                  "value": {
+                    "stringValue": "stop"
+                  }
+                },
+                {
+                  "key": "session.id",
+                  "value": {
+                    "stringValue": "s7430"
+                  }
+                },
+                {
+                  "key": "user.signal",
+                  "value": {
+                    "stringValue": "thumbs_down"
+                  }
+                },
+                {
+                  "key": "test.output",
+                  "value": {
+                    "stringValue": "Booked slot 151."
+                  }
+                }
+              ],
+              "status": {
+                "code": 1,
+                "message": ""
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

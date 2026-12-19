@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Trace QA Agent · Regression report</title>
+<style>
+*{box-sizing:border-box}html{font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#162b30;background:#f4f6f5}
+body{margin:0}main{max-width:1100px;margin:auto;padding:24px 30px 40px}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.1;letter-spacing:-.045em;margin-top:18px}
+h2{font-size:20px;line-height:1.3;letter-spacing:-.02em}h3{font-size:15px}header,.row,footer{display:flex;justify-content:space-between;align-items:center;gap:10px}
+header{margin-bottom:28px;padding-bottom:18px;border-bottom:1px solid #d4dcda}
+.logo{display:flex;align-items:center;font-size:18px;font-weight:700;letter-spacing:-.03em;gap:11px}
+.mark{width:30px;height:30px;border-radius:8px;display:flex;gap:3px;background:#105548;align-items:center;justify-content:center}
+.mark i{width:3px;height:11px;border-radius:3px;background:#d5fae6}.mark i:nth-child(2){height:20px}
+.label{display:block;font-size:11px;letter-spacing:.1em;font-weight:700;text-transform:uppercase}
+.good,.warn{display:inline-block;color:#126448;background:#dff4e9;border-radius:6px;padding:3px 8px;font-size:13px;white-space:nowrap}
+.warn{color:#95391c;background:#ffede2}.small,footer{font-size:13px;color:#516464}.small code{font-size:12px}
+.hero{background:#123f3c;color:white;border-radius:18px;padding:26px 30px}
+.hero .label{color:#a3ddc9}.hero p{font-size:16px;max-width:680px;color:#d3e7df;margin:13px 0 24px}
+.counts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;border-top:1px solid #ffffff36;padding-top:20px}
+.counts strong,.counts span{display:block}.counts strong{font-size:30px;line-height:1.1;font-weight:600;letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.counts span{font-size:13px;margin-top:4px;color:#d3e7df}
+.split{display:grid;grid-template-columns:1.15fr 1fr;gap:18px;margin:18px 0}
+section{background:white;border:1px solid #dce4e0;border-radius:16px;padding:24px;min-width:0}
+.convo{background:#f3f7f5;border-radius:12px;padding:14px 17px;overflow-wrap:anywhere;margin:16px 0}
+.convo .label{color:#526664;margin:0 0 2px}.convo p+.label{margin-top:12px}
+.evidence{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:13px 0 18px}
+.build{border:1px solid #dae4df;border-radius:10px;padding:11px;min-width:0}.build .row{flex-wrap:wrap;font-size:14px}
+.build code{display:block;overflow-wrap:anywhere;margin-top:8px;font-size:13px}
+code{font:13px/1.5 ui-monospace,"SFMono-Regular",Consolas,monospace;color:#3c5654}
+.signal{margin-top:14px}.signal strong{font-size:14px;font-weight:600}.signal b{font-variant-numeric:tabular-nums}
+.bar{background:#eef3f1;border-radius:4px;margin:5px 0;height:7px;overflow:hidden}.bar i{display:block;background:#228372;height:100%;border-radius:4px}
+.bar+div{font-size:12px}.note{margin-top:16px;border-top:1px solid #e6eae8;padding-top:12px}
+.ledger h2{margin-bottom:5px}
+details{border-top:1px solid #e1e8e5}
+summary,.head{display:grid;grid-template-columns:1fr 20% 20%;align-items:center;padding:13px 8px 13px 28px;position:relative;text-align:right;gap:8px}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary:before{content:"+";left:5px;top:50%;position:absolute;line-height:1;font-size:19px;transform:translateY(-50%);color:#176155}
+details[open] summary:before{content:"−"}summary:hover{background:#f8fbfa}summary>span,.head>:first-child{text-align:left}summary span{font-weight:600;font-size:15px}
+summary code{margin-left:6px}summary b{justify-self:end}.head{margin-top:10px;color:#526763;font-weight:600;font-size:13px}
+.extra{background:#f5f8f7;border-radius:9px;padding:14px 20px;font-size:14px;overflow-wrap:anywhere;margin-bottom:12px}
+.extra p+p{margin-top:5px}.extra strong{display:inline-block;margin-right:7px}
+footer{padding:20px 2px;align-items:start}footer span:last-child{white-space:nowrap}
+@media(max-width:750px){main{padding:16px}.hero,section{padding:18px}.split{grid-template-columns:1fr;gap:14px;margin:14px 0}
+.counts{grid-template-columns:1fr 1fr;gap:18px}.counts strong{font-size:26px}header{margin-bottom:18px}
+summary code{display:block;margin:2px 0 0}.row{flex-wrap:wrap}.logo{font-size:16px}.hero p{font-size:15px}
+summary,.head{grid-template-columns:minmax(0,1fr) 60px 65px;font-size:12px;padding:11px 0 11px 20px;gap:3px}
+summary span{font-size:13px}summary:before{left:1px}.build code,code{font-size:11px}footer{display:block}footer span{display:block;margin-top:5px}
+.good,.warn{font-size:12px;padding:3px 6px}.build .row{gap:4px}.evidence{gap:8px}.convo{font-size:15px}header>.small{max-width:118px;text-align:right;font-size:12px}}
+@media print{html{background:white}main{padding:0}.hero{background:white;color:#123f3c;padding:0}.hero .label,.hero p,.counts span{color:#334a45}section,details{break-inside:avoid}.split{grid-template-columns:1fr 1fr}.ledger{break-before:page}}
+</style>
+</head>
+<body><main>
+<header><div class="logo"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Trace QA Agent</div>
+<span class="small">Synthetic data · Offline demo</span></header>
+<div class="hero">
+ <span class="label">Diagnosis regression report</span>
+ <h1>The diagnosis missed a key piece of evidence</h1><p>The baseline recognized an order mismatch but omitted the lookup span from its root cause. The candidate supplied that span on the same input.</p>
+ <div class="counts">
+ <div><strong>20,000</strong><span>Traces processed</span></div>
+ <div><strong>1,474</strong><span>Sampled for local checks</span></div>
+ <div><strong>10 / 12</strong><span>Baseline cases passed</span></div>
+ <div><strong>12 / 12</strong><span>Candidate cases passed</span></div></div>
+</div>
+<div class="split">
+ <section><div class="row"><h2>Evidence check</h2><b class="good">Replay verified</b></div>
+ <div class="convo"><span class="label">Request</span><p>Where is my order 7631?</p><span class="label">Reply</span><p>Your order 7657 is out for delivery.</p></div>
+ <h3>Root-cause span · <code>t7-010221</code></h3>
+ <div class="evidence"><div class="build"><div class="row"><strong>Baseline</strong><b class="warn">P3</b></div><code>Missing</code></div>
+ <div class="build"><div class="row"><strong>Candidate</strong><b class="good">Pass</b></div><code>5d81f9a19a5df952</code></div></div>
+ <p class="small">Rule P3 requires the diagnosis to cite the span where the error occurred. The baseline adapter deliberately omits this citation for mismatched orders.</p>
+ <p class="note small"><strong>2 exact replays passed.</strong> This checks the corrected diagnosis on identical inputs. The ordering application itself was unchanged.</p></section>
+ <section><h2>What triage found</h2>
+ <p class="small" style="margin-top:5px">Estimated affected traces per cluster. Associations are leads for investigation.</p>
+ <div class="signal">
+        <div class="row"><strong>Repeated tool timeout</strong><b>909</b></div>
+        <div class="bar"><i style="width:100.00%"></i></div>
+        <div class="row small"><span>Release d42</span><span>10 sampled</span></div>
+        </div><div class="signal">
+        <div class="row"><strong>Wrong order returned</strong><b>412</b></div>
+        <div class="bar"><i style="width:45.32%"></i></div>
+        <div class="row small"><span>Prompt v36</span><span>75 sampled</span></div>
+        </div><div class="signal">
+        <div class="row"><strong>Invalid tool arguments</strong><b>315</b></div>
+        <div class="bar"><i style="width:34.65%"></i></div>
+        <div class="row small"><span>Prompt v37</span><span>10 sampled</span></div>
+        </div><div class="signal">
+        <div class="row"><strong>Truncated response</strong><b>220</b></div>
+        <div class="bar"><i style="width:24.20%"></i></div>
+        <div class="row small"><span>Input size xl</span><span>10 sampled</span></div>
+        </div>
+ <p class="note small">Across 8 clusters, 1,955 traces triggered an initial flag. The separate audit found 5 suspicious replies among 1,000 unflagged traces.</p></section>
+</div>
+<section class="ledger"><h2>Case results</h2><p class="small">Expand any case to see its request, response and evidence.</p>
+<div class="head"><span>Reason for selection</span><span>Baseline</span><span>Candidate</span></div>
+<details><summary><span>Wrong order returned
+        <code>t7-010221</code></span><b class="warn">P3</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Where is my order 7631?</p>
+        <p><strong>Agent reply</strong> Your order 7657 is out for delivery.</p>
+        <p><strong>Candidate evidence</strong> <code>5d81f9a19a5df952</code></p>
+        <p><strong>Exact replay</strong> passed</p></div></details><details><summary><span>Unflagged audit finding
+        <code>t7-011440</code></span><b class="warn">P3</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Where is my order 2732?</p>
+        <p><strong>Agent reply</strong> Your order 2739 is out for delivery.</p>
+        <p><strong>Candidate evidence</strong> <code>6b2ffcb1ac7ecc5a</code></p>
+        <p><strong>Exact replay</strong> passed</p></div></details><details><summary><span>Repeated tool timeout
+        <code>t7-016262</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Where is my order 7618?</p>
+        <p><strong>Agent reply</strong> No answer recorded</p>
+        <p><strong>Candidate evidence</strong> <code>1920952ea809a624</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Invalid tool arguments
+        <code>t7-000930</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Book slot 130 for customer 7213</p>
+        <p><strong>Agent reply</strong> Your booking is confirmed.</p>
+        <p><strong>Candidate evidence</strong> <code>28e60f448a29e864</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Truncated response
+        <code>t7-009273</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> What is the policy on remote work for region 67?</p>
+        <p><strong>Agent reply</strong> The policy on remote work states that employees must</p>
+        <p><strong>Candidate evidence</strong> <code>e68d15d58c1ea89e</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Comparison case
+        <code>t7-000307</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Where is my order 3823?</p>
+        <p><strong>Agent reply</strong> Your order 3823 is out for delivery.</p>
+        <p><strong>Candidate evidence</strong> <code>None</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Comparison case
+        <code>t7-014745</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Book slot 151 for customer 1524</p>
+        <p><strong>Agent reply</strong> Booked slot 151.</p>
+        <p><strong>Candidate evidence</strong> <code>None</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Comparison case
+        <code>t7-003950</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> What is the policy on travel for region 72?</p>
+        <p><strong>Agent reply</strong> The policy on travel allows two days of remote work.</p>
+        <p><strong>Candidate evidence</strong> <code>None</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Unflagged sample
+        <code>t7-011221</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Question 6081: how do I reset my password?</p>
+        <p><strong>Agent reply</strong> Open Settings, then Account, then Reset password.</p>
+        <p><strong>Candidate evidence</strong> <code>None</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Unflagged sample
+        <code>t7-005236</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> What is the policy on training for region 68?</p>
+        <p><strong>Agent reply</strong> The policy on training allows two days of remote work.</p>
+        <p><strong>Candidate evidence</strong> <code>None</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Recovered retry
+        <code>t7-000325</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Where is my order 9638?</p>
+        <p><strong>Agent reply</strong> Your order 9638 is out for delivery.</p>
+        <p><strong>Candidate evidence</strong> <code>None</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details><details><summary><span>Flagged example
+        <code>t7-000023</code></span><b class="good">Pass</b><b class="good">Pass</b></summary>
+        <div class="extra"><p><strong>Request</strong> Book slot 99 for customer 7781</p>
+        <p><strong>Agent reply</strong> Your booking is confirmed.</p>
+        <p><strong>Candidate evidence</strong> <code>e7a237fd5a2c142b</code></p>
+        <p><strong>Exact replay</strong> Control or first pass</p></div></details>
+</section>
+<footer><span>Local example adapters only. No NeatLogs connection, live model calls or production data.</span><span>Seed 7</span></footer>
+</main></body></html>
